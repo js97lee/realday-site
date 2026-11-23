@@ -1,10 +1,10 @@
 # REALDAY company website
 
-Static company site for REALDAY, centered on AVORA Film Studio, the planning/design team, and the development team.
+Static company site for REALDAY, centered on AVORA, the planning/design team, and the development team.
 
 ## Edit and preview
 
-Content lives in `scripts/render-site.mjs`. Styles and browser interactions live in `dist/company.css` and `dist/company.js`.
+Page templates live in `scripts/render-site.mjs`, with English and Simplified Chinese copy in `scripts/translations.json`. Styles and browser interactions live in `dist/company.css` and `dist/company.js`.
 
 ```sh
 node scripts/render-site.mjs
@@ -15,11 +15,11 @@ Open `http://localhost:4173`. No dependency installation or build step is requir
 
 ## Content
 
-- Six pages: home, AVORA, expertise, work, about, and R&D Lab.
+- Six pages in Korean, English, and Simplified Chinese: home, AVORA, expertise, work, about, and R&D Lab.
 - Work filters and case details use `dist/work-data.json`, generated alongside the pages.
-- AVORA screens are labeled as educational UI demos or a planning example. Export functionality is described against the v4.1.1 guide.
+- AVORA screenshots show its public website. The Film Studio workflow is labeled with the v4.1.1 guide version.
 - Case metrics belong to the development group's historical projects, not AVORA usage.
-- The company profile PDF and source portfolio imagery reflect the approved company introduction dated 2026-10-22.
+- Each language links to its matching 21-page company profile in `dist/assets/documents/`. The contact dialog opens a draft in the visitor’s email app.
 - R&D subjects describe research directions, without asserting release dates or available product features.
 
 ## Hosting
