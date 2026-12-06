@@ -1,11 +1,25 @@
+// Preserve homepage bookmarks to sections now represented in Our Project.
+if (['#capabilities', '#expertise', '#content', '#software', '#design'].includes(location.hash) && document.querySelector('.landing-film')) {
+ location.replace('#ventures');
+}
+
+// Preserve links to the former press section in each language.
+if (location.hash === '#press' && document.querySelector('.project-index')) {
+ const pressPage = document.querySelector('#navigation a[href$="/press/"]');
+ if (pressPage) location.replace(pressPage.href);
+}
 const header=document.querySelector('.site-header');
 const menu=document.querySelector('.menu-toggle');
-const productMenu=document.querySelector('.product-menu');
-function closeMenu(){productMenu.open=false;header.classList.remove('is-open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label',menu.dataset.openLabel);}
-menu.addEventListener('click',()=>{const open=header.classList.toggle('is-open');if(!open)productMenu.open=false;menu.setAttribute('aria-expanded',String(open));menu.setAttribute('aria-label',open?menu.dataset.closeLabel:menu.dataset.openLabel);});
+function setMenuOpen(open) {
+ header.classList.toggle('is-open', open);
+ menu.setAttribute('aria-expanded', String(open));
+ menu.setAttribute('aria-label', open ? menu.dataset.closeLabel : menu.dataset.openLabel);
+}
+function closeMenu(){setMenuOpen(false);}
+menu.addEventListener('click', () => setMenuOpen(!header.classList.contains('is-open')));
 document.querySelectorAll('#navigation a').forEach(a=>a.addEventListener('click',closeMenu));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&header.classList.contains('is-open')){closeMenu();menu.focus();}});
-window.matchMedia('(min-width:681px)').addEventListener('change',e=>{if(e.matches)closeMenu();});
+window.matchMedia('(min-width:841px)').addEventListener('change',e=>{if(e.matches)closeMenu();});
 
 const tabs=[...document.querySelectorAll('[role="tab"]')];
 function activateTab(tab,focus=false){tabs.forEach(t=>{const selected=t===tab;t.setAttribute('aria-selected',String(selected));t.tabIndex=selected?0:-1;document.getElementById(t.getAttribute('aria-controls')).hidden=!selected;});if(focus)tab.focus();}
@@ -40,7 +54,6 @@ languageMenu.querySelectorAll('a').forEach(link => {
  link.addEventListener('click', () => { link.hash = location.hash; });
 });
 document.addEventListener('click', event => {
- if (!productMenu.contains(event.target)) productMenu.open = false;
  if (!languageMenu.contains(event.target)) languageMenu.open = false;
 });
 languageMenu.addEventListener('keydown', event => {
@@ -50,13 +63,7 @@ languageMenu.addEventListener('keydown', event => {
  }
 });
 
-productMenu.addEventListener('keydown', event => {
- if (event.key === 'Escape' && productMenu.open) {
-  event.stopPropagation();
-  productMenu.open = false;
-  productMenu.querySelector('summary').focus();
- }
-});
+
 
 const contactDialog = document.querySelector('.contact-dialog');
 const contactForm = contactDialog.querySelector('form');

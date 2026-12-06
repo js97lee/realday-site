@@ -1,0 +1,38 @@
+:root {
+  --paper: #fff;
+  --ink: #141b26;
+  --blue: #2048ac;
+  --pad: clamp(20px, 4.4vw, 84px);
+}
+.company-intro .banner-slogan {
+  margin-bottom: clamp(12px, 1.25vw, 21px);
+  font: 650 clamp(12px, 1.1vw, 17px)/1.45 var(--display);
+  letter-spacing: .11em; color: #fff; text-shadow: 0 1px 5px #10223e99;
+}
+.company-team-intro, .business-card p { color: #455469; line-height: 1.65; }
+.business-card p:lang(zh-CN) { word-break: normal; }
+.team-about, .company-history { padding-block: clamp(55px, 6vw, 104px); }
+.team-about h2, .company-history h2 { font-size: clamp(30px, 3.2vw, 56px); }
+.company-business {
+  padding-block: clamp(28px, 3.2vw, 56px) clamp(36px, 4vw, 68px);
+  background: radial-gradient(ellipse at 54% 55%, #eaf1ff 0%, #f8faff 52%, transparent 78%);
+}
+.business-list { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.3vw, 23px); }
+.business-card {
+  position: relative; display: flex; flex-direction: column; align-items: start; padding: clamp(19px, 1.85vw, 32px);
+  background: #fff; border: 1px solid #d3dff1; border-radius: 14px; color: #10243c;
+  transition: border-color .16s, box-shadow .16s;
+}
+.business-icon { display: block; width: clamp(40px, 3.7vw, 60px); height: auto; color: #17456b; }
+.business-card h2 { margin: clamp(20px, 2.05vw, 35px) 0 8px; font-size: clamp(20px, 1.65vw, 28px); line-height: 1.25; letter-spacing: -.045em; }
+.business-card p { margin: 0; font-size: clamp(14px, 1.02vw, 17px); }
+.business-arrow { position: absolute; top: 16px; right: 19px; color: #446681; font-size: 17px; }
+.business-card:hover, .business-card:focus-visible { border-color: #80a5d1; box-shadow: 0 4px 17px rgb(40 72 125 / 9%); }
+@media (max-width: 1000px) {
+  .business-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 540px) {
+  .business-list { grid-template-columns: 1fr; }
+}
+.team-about { background: #f1f5fb; }
+.company-team-intro { margin: 20px 0 clamp(28px, 3vw, 48px); max-width: 46em; }

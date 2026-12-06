@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <symbol id="studio" viewBox="0 0 48 48">
+    <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M6 19h36v20a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2zM6 19l-1.4-7.4L39.7 5l1.4 7.4zM12 10.2l5 6.5m5-8.4 5.1 6.6m5-8.5 5.1 6.6"/>
+      <path d="m20 25 9 5-9 5z"/>
+    </g>
+  </symbol>
+  <symbol id="exhibit" viewBox="0 0 48 48">
+    <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m4 23 5-10a3 3 0 0 1 3-2h3m29 12-5-10a3 3 0 0 0-3-2h-3"/>
+      <path d="M4 23c4-1.5 11-1.5 16 0v5c0 4-2 7-6.5 7h-3C6 35 4 32 4 28zm24 0c5-1.5 12-1.5 16 0v5c0 4-2 7-6.5 7h-3C30 35 28 32 28 28zM20 26q4-4 8 0"/>
+      <path d="m31.5 27 3-2"/>
+    </g>
+  </symbol>
+  <symbol id="development" viewBox="0 0 48 48">
+    <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M30 33H6a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2h29a2 2 0 0 1 2 2v7M4 13h33M17 33v6m-6 0h16m-14-20-4 4 4 4m7-8 4 4-4 4"/>
+      <rect x="30" y="17" width="14" height="25" rx="2.6"/>
+      <path d="M35 21h4m-3 17h2"/>
+    </g>
+  </symbol>
+  <symbol id="workshop" viewBox="0 0 48 48">
+    <g fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M14 21V7h29v22H24M20 13h15m-15 5h9"/>
+      <circle cx="11" cy="23.5" r="4"/>
+      <path d="M4 41v-5a6 6 0 0 1 6-6h5l8-5 2 3-9 7v6M7.5 35v6m24-12 4 9m-3-3h5"/>
+    </g>
+  </symbol>
+</svg>

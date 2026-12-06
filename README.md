@@ -15,7 +15,7 @@ Open `http://localhost:4173`. No dependency installation or build step is requir
 
 ## Content
 
-- Six pages in Korean, English, and Simplified Chinese: home, AVORA, expertise, work, about, and R&D Lab.
+- Seven pages in Korean, English, and Simplified Chinese: home, AVORA, AX Education, Project, Press, About, and R&D Lab.
 - Work filters and case details use `dist/work-data.json`, generated alongside the pages.
 - AVORA screenshots show its public website. The Film Studio workflow is labeled with the v4.1.1 guide version.
 - Case metrics belong to the development group's historical projects, not AVORA usage.

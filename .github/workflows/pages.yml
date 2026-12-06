@@ -36,7 +36,7 @@ jobs:
               if (entry.isDirectory()) visit(file);
               else if (file.endsWith('.html')) {
                 const html = fs.readFileSync(file, 'utf8');
-                fs.writeFileSync(file, html.replace(/(href|src)="\/(?!\/)/g, '$1="' + base));
+                fs.writeFileSync(file, html.replace(/(href|src|poster)="\/(?!\/)/g, '$1="' + base));
               }
             }
           }
